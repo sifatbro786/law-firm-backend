@@ -8,7 +8,7 @@ const auth = require("../middleware/auth");
 const router = express.Router();
 
 // Your backend API URL
-const BASE_URL = "https://api.kormordon.com";
+const BASE_URL = process.env.RENDER_EXTERNAL_URL || process.env.BASE_URL || "http://localhost:5000";
 
 // Ensure upload directory exists
 const uploadDir = path.join(__dirname, "../uploads/cases");

@@ -7,7 +7,7 @@ const path = require("path");
 const router = express.Router();
 
 // Your backend API URL
-const BASE_URL = "https://api.kormordon.com";
+const BASE_URL = process.env.RENDER_EXTERNAL_URL || process.env.BASE_URL || "http://localhost:5000";
 
 // Helper function to get full image URL
 const getFullImageUrl = (filename) => {
